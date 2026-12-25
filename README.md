@@ -89,39 +89,6 @@
   </tr>
 </table>
 
-### 3. 个人站与开源探索 · Personal & Explorations
-
-<table>
-  <tr>
-    <td align="center" width="76">
-      <a href="https://github.com/shangzz2004-glitch/personal-site">
-        <img src="./assets/icons/icon-personal-site.png" width="54" alt="Shangzz Studio" />
-      </a>
-    </td>
-    <td width="210">
-      <a href="https://github.com/shangzz2004-glitch/personal-site"><strong>personal-site</strong></a><br/>
-      <sub><code>HTML</code> · <code>CSS</code> · <code>Portfolio</code></sub>
-    </td>
-    <td>
-      <strong>Shangzz 个人网站</strong><br/>
-      个人简介、作品集与创意实验展示页。
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="76">
-      ✨
-    </td>
-    <td width="210">
-      <a href="https://github.com/shangzz2004-glitch/ziwei-chart"><strong>ziwei-chart</strong></a> <sub>(Fork)</sub><br/>
-      <sub><code>TypeScript</code> · <code>Web App</code></sub>
-    </td>
-    <td>
-      <strong>开源紫微斗数命盘工具</strong><br/>
-      参与探索与二次研究的开源排盘应用（真太阳时、可视化命盘分析与 AI 解读）。
-    </td>
-  </tr>
-</table>
-
 ---
 
 ## 技术栈与专注方向 · Focus
